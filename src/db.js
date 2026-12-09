@@ -6,3 +6,4 @@ const products = [
 ];
 
 module.exports = { products };
+{ id: 4, name: 'Eraser', qty: 80 },
